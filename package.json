@@ -1,0 +1,19 @@
+{
+  "name": "zabbb-pos",
+  "version": "2.1.0",
+  "main": "main.js",
+  "description": "Zabbb Phone Accessories Point of Sale System",
+  "keywords": ["pos", "point-of-sale", "inventory", "electron"],
+  "author": "Bitlynx Controls Ltd",
+  "license": "ISC",
+  "type": "commonjs",
+  "scripts": {
+    "start": "electron .",
+    "serve": "npx http-server -p 3000 -o .",
+    "build": "electron-packager . \"Zabbb Phone Accesories\" --platform=win32 --arch=x64 --icon=assets/icons/icon.ico --overwrite"
+  },
+  "devDependencies": {
+    "electron": "^39.2.1",
+    "electron-packager": "^17.1.2"
+  }
+}

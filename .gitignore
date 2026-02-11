@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Electron build output
+dist/
+out/
+Zabbb Phone Accesories-win32-x64/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
